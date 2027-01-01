@@ -8,7 +8,7 @@
 //   // So on first load, we just READ from localStorage via getCurrentUser()
 //   const [user, setUser] = useState(() => getCurrentUser());
 
-//   const login = (userData) => {
+//   const login = (userData) => {   
 //     // authService already called localStorage.setItem() before this runs
 //     // We just sync React state here
 //     setUser(userData);
